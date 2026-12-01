@@ -97,6 +97,7 @@ Four StrikeFound upstream repositories are unavailable; no new alias is publishe
 - `interception-v2` forwards to `interception-v2-sdk`
 - `interceptor` forwards to `interceptor-sdk`
 - `interceptor-gamepad-controller` forwards to `interceptor-gamepad-controller-sdk`
+- `interceptor-keyboard-mouse-read` forwards to `interceptor-keyboard-mouse-read-sdk` (1.0.11.26). See the [READ setup and CMake guide](https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ#readme).
 - `interceptor-keyboard-mouse` forwards to `interceptor-keyboard-mouse-sdk`
 - `interceptor-multilang` forwards to `interceptor-multilang-sdk`
 - `network-emulation-sdk` forwards to `network-emulation-sdk-sdk`

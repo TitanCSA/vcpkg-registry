@@ -1,6 +1,6 @@
 {
   "registry": "https://github.com/TitanCSA/vcpkg-registry",
-  "baseline": "9a706cf6992544778eb26a8b4244e303292f1ce6",
+  "baseline": "c56a0f31bbf2f0434169d93a195ce3a9e9de2010",
   "curated_microsoft_registry": false,
   "ports": [
     {
@@ -86,6 +86,12 @@
       "project": "Interceptor-Gamepad-Controller",
       "version": "1.0.13",
       "source": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/f6abf965e5a3e229c1b450322212aa07ec5a4cfc/release-assets/Interceptor-Gamepad-Controller/sdk-v1.0.13/interceptor-gamepad-controller-sdk-1.0.13.tar.gz"
+    },
+    {
+      "name": "interceptor-keyboard-mouse-read-sdk",
+      "project": "Interceptor-Keyboard-Mouse-READ",
+      "version": "1.0.11.26",
+      "source": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8457d9b2c99ac3b204a922b98c2a9ef169fad8e9/release-assets/Interceptor-Keyboard-Mouse-READ/sdk-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.26.tar.gz"
     },
     {
       "name": "interceptor-keyboard-mouse-sdk",
@@ -340,6 +346,12 @@
       "name": "interceptor-gamepad-controller",
       "legacy_port": "interceptor-gamepad-controller-sdk",
       "version": "1.0.13"
+    },
+    {
+      "project": "Interceptor-Keyboard-Mouse-READ",
+      "name": "interceptor-keyboard-mouse-read",
+      "legacy_port": "interceptor-keyboard-mouse-read-sdk",
+      "version": "1.0.11.26"
     },
     {
       "project": "Interceptor-Keyboard-Mouse",
