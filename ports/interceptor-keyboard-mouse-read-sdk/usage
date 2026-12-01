@@ -1,0 +1,6 @@
+Use the package with CMake:
+
+    find_package(InterceptorRead CONFIG REQUIRED)
+    target_link_libraries(your_target PRIVATE InterceptorRead::SDK)
+
+Include InterceptorRead.h. Install the matching signed READ demo driver separately.

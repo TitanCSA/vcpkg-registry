@@ -1,0 +1,11 @@
+{
+  "name": "interceptor-keyboard-mouse-read",
+  "version-string": "1.0.11.26",
+  "homepage": "https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ",
+  "license": "MIT",
+  "supports": "windows & x64 & !uwp",
+  "description": "Alias for the interceptor-keyboard-mouse-read-sdk SDK port.",
+  "dependencies": [
+    "interceptor-keyboard-mouse-read-sdk"
+  ]
+}
